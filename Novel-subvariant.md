@@ -1,7 +1,11 @@
 # Script to reconstruct the tree of the novel subvariant from 
 
-Download the fasta and tsv files from GISAID. The mutations that are synapomorphic to this novel subvariant are Spike_L452Q, Spike_ F490S, Spike_T859N. On April, 21st there are 357 sequences.
+1. Download the fasta and tsv files from GISAID. The mutations that are synapomorphic to this novel subvariant are Spike_L452Q, Spike_ F490S, Spike_T859N. On April, 21st there are 357 sequences.
 
+2. Install Nextstrain and Auspice environments using conda
+https://docs.nextstrain.org/en/latest/guides/install/augur_install.html
+
+3. Run the script
 ```
 #Activate nexstrain environment
 conda activate nextstrain;
@@ -44,7 +48,5 @@ auspice.js view --datasetDir auspice/;
 357                                                                                                                                                                                                                                                                                                               
 21bp insertion at ref position 22297
 pruning leaf  hCoV-19/Ecuador/UEES-12976/2021
-                                                                                                
-
-
+                                                                                         
 ```
