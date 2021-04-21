@@ -3,8 +3,8 @@
 Download the fasta and tsv files from GISAID. The mutations that are synapomorphic to this novel subvariant are Spike_L452Q, Spike_ F490S, Spike_T859N. On April, 21st there are 357 sequences.
 
 ```
-#Activate conda
-conda activate nextstrain
+#Activate nexstrain environment
+conda activate nextstrain;
 
 #Count the number of sequences
 grep -c ">" data/sequences.fasta;
@@ -30,11 +30,13 @@ augur ancestral --tree results/tree.nwk --alignment results/aligned.fasta --outp
 #Translation
 augur translate --tree results/tree.nwk --ancestral-sequences results/nt_muts.json --reference-sequence config/coronavirus.gb --output results/aa_muts.json;
 
+#Dectivate nexstrain environment
 conda deactivate;
 
+#Activate auspice environment
 conda activate auspice;
 
-auspice.js view --datasetDir auspice/
+auspice.js view --datasetDir auspice/;
 ```
 
 ### Some important output
